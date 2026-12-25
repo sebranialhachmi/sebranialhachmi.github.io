@@ -7,6 +7,7 @@
 
 ## الصلاحيات
 - **الكاميرا:** لمسح الرموز فقط. الصور لا تُحفظ ولا تُرسل، وتتم قراءة الرمز على هاتفك.
+- **صورة من المعرض:** إن اخترت صورة لتقرأ رمزًا منها، تُقرأ على هاتفك فقط ولا تُرسل.
 
 ## الإعلانات
 يعرض التطبيق إعلانات من Google AdMob. قد تجمع Google معرّف الإعلانات في جهازك وبيانات تقنية عامة لعرض الإعلانات وقياسها، حسب [سياسة خصوصية Google](https://policies.google.com/privacy). في الدول التي تتطلب ذلك نطلب موافقتك أولًا، وتقدر تغيير اختيارك من إعدادات التطبيق. تقدر أيضًا إعادة ضبط معرّف الإعلانات أو تقييده من إعدادات هاتفك.
@@ -31,6 +32,7 @@ Everything you enter or save stays on your phone only. No account is required, a
 
 ## Permissions
 - **Camera:** only to scan codes. Images are not saved or uploaded; codes are read on your phone.
+- **Photo from gallery:** if you pick a photo to read a code from it, it is read on your phone only and never uploaded.
 
 ## Ads
 The app shows ads from Google AdMob. Google may collect your device's advertising ID and general technical data to show and measure ads, under the [Google Privacy Policy](https://policies.google.com/privacy). Where required, we ask for your consent first, and you can change your choice in the app settings. You can also reset or limit your advertising ID in your phone settings.
